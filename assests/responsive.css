@@ -1,0 +1,20 @@
+@media(max-width:767px)
+{
+      .container1{
+        width: 100%;
+      }
+
+
+      .gradient-text{
+        width: auto;
+        font-size: 32px;
+      }
+
+      .hero-content{
+        padding: 0;
+      }
+
+      section{
+        padding: 20px;
+      }
+}
